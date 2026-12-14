@@ -29,14 +29,21 @@ Building web platforms and mobile apps since 2022, with a focus on Laravel, Flut
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/mr-ruhid/rj-cms-ai"><img src="https://raw.githubusercontent.com/mr-ruhid/mr-ruhid/main/assets/rjnexus.svg" width="110" alt="RJ Nexus logo"></a>
+<h3><a href="https://github.com/mr-ruhid/rj-cms-ai">RJ CMS Nexus</a></h3>
+<p>An open-source, large-scale CMS platform from the RJ CMS family. Actively maintained and steadily growing.</p>
+<p><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"></p>
+<a href="https://github.com/mr-ruhid/rj-cms-ai"><img src="https://img.shields.io/badge/View%20repository-181717?style=for-the-badge&logo=github" alt="View repository"></a>
+</td>
+<td width="33%" align="center" valign="top">
 <a href="https://github.com/mr-ruhid/simsek_torrent"><img src="https://raw.githubusercontent.com/mr-ruhid/simsek_torrent/main/assets/logo/app_logo.png" width="110" alt="Simsek Torrent logo"></a>
 <h3><a href="https://github.com/mr-ruhid/simsek_torrent">Simsek Torrent</a></h3>
 <p>A Windows app combining a torrent client, a multi-part download manager and a built-in web browser. Now in 0.1 Beta.</p>
 <p><img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows"></p>
 <a href="https://github.com/mr-ruhid/simsek_torrent"><img src="https://img.shields.io/badge/View%20repository-181717?style=for-the-badge&logo=github" alt="View repository"></a>
 </td>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
 <a href="https://github.com/mr-ruhid/devspork"><img src="https://raw.githubusercontent.com/mr-ruhid/devspork/master/assets/icon/app_icon.png" width="110" alt="DevSpork app icon"></a>
 <h3><a href="https://github.com/mr-ruhid/devspork">DevSpork</a></h3>
 <p>A newer mobile app project, in active development.</p>
@@ -72,7 +79,7 @@ Building web platforms and mobile apps since 2022, with a focus on Laravel, Flut
 
 ## Currently
 
-- <img src="https://raw.githubusercontent.com/mr-ruhid/mr-ruhid/main/assets/icons/rocket.svg" width="18" height="18" alt=""> Developing **Simsek Torrent** and **DevSpork**
+- <img src="https://raw.githubusercontent.com/mr-ruhid/mr-ruhid/main/assets/icons/rocket.svg" width="18" height="18" alt=""> Developing **RJ CMS Nexus**, **Simsek Torrent** and **DevSpork**
 - <img src="https://raw.githubusercontent.com/mr-ruhid/mr-ruhid/main/assets/icons/book.svg" width="18" height="18" alt=""> Learning **Python** for AI-related work
 
 ## Get in Touch
