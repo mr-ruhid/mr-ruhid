@@ -94,6 +94,8 @@ If my projects have been useful to you, consider supporting their continued deve
 
 <div align="center">
 
+<a href="https://www.patreon.com/c/mr_ruhid"><img src="https://img.shields.io/badge/Support-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Support on Patreon" height="36"></a>
+&nbsp;&nbsp;
 <a href="https://kofe.al/@ruhidjavadoff"><img src="https://img.shields.io/badge/Support-Kofe.al-8B5E3C?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Support on Kofe.al" height="36"></a>
 &nbsp;&nbsp;
 <a href="https://cayvoy.com/donate/ruhid4715"><img src="https://img.shields.io/badge/Donate-Çayvoy-D97706?style=for-the-badge" alt="Donate via Çayvoy" height="36"></a>
